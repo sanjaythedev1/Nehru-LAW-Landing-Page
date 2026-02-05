@@ -100,7 +100,7 @@ function App() {
                 <h1 className="hero-title">Developing Future Legal Professionals</h1>
                 <p className="hero-subtitle">From Classroom to Courtroom</p>
                 <p className="hero-description">
-                  Nehru Academy of Law (NAL), a premier law institute in Kerala and a sister concern of the prestigious Nehru Group of Institutions (NGI), offers quality legal education rooted in excellence and integrity.
+                  Nehru Academy of Law (NAL), a premier law institute in Kerala,under the prestigious Nehru Group of Institutions (NGI), offers quality legal education rooted in excellence and integrity.
                 </p>
               </Col>
 
@@ -165,7 +165,7 @@ function App() {
           <p className="fs-3">
             <ul>
               <li>Established in <strong> 2015,</strong> and backed by NGI’s rich academic legacy since <strong>1968,</strong>  NAL is committed to shaping <strong>future advocates, legal professionals, and leaders</strong>  through a <strong>student-centric, practice-oriented law curriculum.</strong>  With <strong>experienced faculty,</strong>  innovative teaching methods, and an <strong>extensive law syllabus,</strong>  the Academy prepares students for successful careers in <strong>advocacy, judiciary, corporate law, public service, and academia.</strong>  Located in the serene campus of <strong>Jawahar Gardens, Lakkidi,</strong>  NAL provides an ideal learning environment that integrates <strong>teaching, research, ethics, and social responsibility,</strong>  empowering students to use law as a tool for <strong>justice, leadership, and social transformation.</strong></li> <br />
-              <li> <strong> Nehru Academy of Law (NAL)</strong> offers <strong>four law programmes,including five-year integrated B.B.A., LL.B. (Hons), B.Com., LL.B. (Hons), three-year LL.B. (Unitary) and two year LL.M programme</strong>   with Double specialisation Criminal law and Constitutional law, all structured in strict compliance with the <strong>Bar Council of India Rules of Legal Education and University of Calicut regulation.</strong></li> <br />
+              <li> <strong> Nehru Academy of Law (NAL)</strong> offers <strong>four law programmes,including five-year integrated B.B.A., LL.B. (Hons), B.Com., LL.B. (Hons), three-year LL.B. (Unitary) and two year LL.M programme</strong>   with Double specialisation in Criminal law and Constitutional law, all structured in strict compliance with the <strong>Bar Council of India Rules of Legal Education and University of Calicut regulation.</strong></li> <br />
               <li> The five-year integrated programmes comprise a strong foundation in <strong>business and management studies,</strong>  core <strong>law subjects,</strong> and a wide range of <strong> elective courses.</strong> Students can specialise through elective groups such as <strong>Constitutional Law, Business Law, Intellectual Property Law,</strong>  and other university-approved specialisations. On successful completion, students are awarded an <strong>Honours Degree with specialisation,</strong>  preparing them for careers in <strong> advocacy, judiciary, corporate law, and public service.</strong></li>
             </ul>
 

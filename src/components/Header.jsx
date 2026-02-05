@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Container } from "react-bootstrap";
 import "./Header.css";
-import mainl from "../assets/Images/mainl.png";
+import lawLogo from "../assets/Images/lawLogo.png";
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -25,7 +25,7 @@ function Header() {
       <Container fluid className="header-container">
         <div className="header-top">
           <div className="logo">
-            <img src={mainl} alt="NAL Logo" />
+            <img src={lawLogo} alt="NAL Logo" />
           </div>
 
           {/* MOBILE HAMBURGER using Font Awesome */}

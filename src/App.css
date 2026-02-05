@@ -240,6 +240,10 @@ body {
   text-align: start;
 }
 
+.why-choose-NAL{
+  font-size: 2.8rem;
+}
+
 @media (max-width: 768px) {
   .parallax-section {
     background-image: url("./assets/Images/im17.webp");
@@ -738,4 +742,51 @@ body {
   color: var(--primary);
   text-decoration: none;
   cursor: pointer;
+}
+
+/* Training and placement  */
+/* PLACEMENT PARALLAX SECTION */
+.placement-parallax {
+  background-image: url("./assets/Images/im14.webp");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.placement-overlay {
+  min-height: 100vh;
+  width: 100%;
+
+  background: linear-gradient(120deg,
+      rgba(0, 0, 0, 0.55),
+      rgba(20, 20, 20, 0.85));
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+.training-placement-heading{
+ font-size: 2.8rem;
+}
+
+@media (max-width: 768px) {
+  .placement-parallax {
+    background-attachment: scroll;
+    background-position: center top;
+    min-height: 100svh;
+  }
+
+  .placement-overlay {
+    min-height: 100svh;
+    padding: 40px 16px;
+  }
+
+  .placement-content p {
+    line-height: 1.7;
+    text-align: left;
+    
+  }
 }

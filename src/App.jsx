@@ -72,7 +72,8 @@ function App() {
     },
     {
       id: 4,
-      title: "LL.M Double specialisation (Criminal law and Constitutional law)",
+      title: "LL.M Double specialisation",
+      specialization: "(Criminal Law & Constitutional Law)",
       duration: "2 Years",
       img: img7,
       alt: "LL.M",
@@ -127,11 +128,11 @@ function App() {
       {/* ===============Program Offered=========== */}
       <section className="content-section">
         <Container>
-          <h2 className="mb-4 text-center" style={{ color: "#4b110e" }}>
+          <h2 className="mb-4 text-center" style={{ color: "#4b110e", fontSize: '2.8rem' }}>
             Programs Offered
           </h2>
           <Row className="g-4">
-            {programData.map(({ id, title, duration, img, alt }) => (
+            {programData.map(({ id, title, duration, img, alt, specialization }) => (
               <Col key={id} xs={12} sm={6} md={3}>
                 <Card className="h-100 shadow-sm border-0">
                   <Card.Img
@@ -140,11 +141,15 @@ function App() {
                     alt={alt}
                     style={{ height: "180px", objectFit: "cover" }}
                   />
-                  <Card.Body className="d-flex flex-column">
-                    <Card.Title style={{ color: "#b66d29", fontWeight: "600" }}>
-                      {title}
+                  <Card.Body className="d-flex flex-column text-center">
+                    <Card.Title style={{ color: "#000000", fontWeight: "700", fontSize: '1.2rem' }}>
+                      {title}  <small className=" d-block" style={{ fontSize: "0.8rem" }}>
+                        {specialization}
+                      </small>
+
                     </Card.Title>
-                    <Card.Text className="mt-auto text-muted">{duration}</Card.Text>
+                    <Card.Text className="mt-auto ">{duration}</Card.Text>
+                    {/* <small>{programData.specialization}</small>  */}
                   </Card.Body>
                 </Card>
               </Col>
@@ -156,13 +161,14 @@ function App() {
       {/* ========Section 3======== */}
       <section className="about-nal-section">
         <Container className="about-nal-container">
+          <h2 className="text-warning text-center fw-bold" style={{ fontSize: '2.8rem' }}>About-US</h2>
           <p className="fs-3">
             <ul>
               <li>Established in <strong> 2015,</strong> and backed by NGI’s rich academic legacy since <strong>1968,</strong>  NAL is committed to shaping <strong>future advocates, legal professionals, and leaders</strong>  through a <strong>student-centric, practice-oriented law curriculum.</strong>  With <strong>experienced faculty,</strong>  innovative teaching methods, and an <strong>extensive law syllabus,</strong>  the Academy prepares students for successful careers in <strong>advocacy, judiciary, corporate law, public service, and academia.</strong>  Located in the serene campus of <strong>Jawahar Gardens, Lakkidi,</strong>  NAL provides an ideal learning environment that integrates <strong>teaching, research, ethics, and social responsibility,</strong>  empowering students to use law as a tool for <strong>justice, leadership, and social transformation.</strong></li> <br />
               <li> <strong> Nehru Academy of Law (NAL)</strong> offers <strong>four law programmes,including five-year integrated B.B.A., LL.B. (Hons), B.Com., LL.B. (Hons), three-year LL.B. (Unitary) and two year LL.M programme</strong>   with Double specialisation Criminal law and Constitutional law, all structured in strict compliance with the <strong>Bar Council of India Rules of Legal Education and University of Calicut regulation.</strong></li> <br />
               <li> The five-year integrated programmes comprise a strong foundation in <strong>business and management studies,</strong>  core <strong>law subjects,</strong> and a wide range of <strong> elective courses.</strong> Students can specialise through elective groups such as <strong>Constitutional Law, Business Law, Intellectual Property Law,</strong>  and other university-approved specialisations. On successful completion, students are awarded an <strong>Honours Degree with specialisation,</strong>  preparing them for careers in <strong> advocacy, judiciary, corporate law, and public service.</strong></li>
             </ul>
-         
+
 
 
           </p>
@@ -190,26 +196,46 @@ function App() {
       <section className="parallax-section">
         <div className="parallax-overlay">
           <Container>
-            <h2 className="text-warning fw-bold text-center">Why Choose Nehru Academy of Law?</h2>
-            <p className="  fs-3"> 
+            <h2 className="text-warning fw-bold text-center why-choose-NAL">Why Choose Nehru Academy of Law?</h2>
+            <p className="  fs-3">
               Backed by the prestigious Nehru Group of Institutions (NGI) with an academic legacy since 1968, Nehru Academy of Law offers BCI-approved, nationally recognized law programmes designed to build competent and ethical legal professionals. With an integrated, career-focused curriculum, experienced faculty, and strong emphasis on practical legal training through moot courts, internships, research, and court exposure, NAL prepares students for diverse careers in advocacy, judiciary, corporate law, and public service. The Academy awards and Honours Degree with specialisation, nurtures professional ethics and social responsibility, and provides an ideal learning atmosphere in its green, serene campus at Jawahar Gardens, Lakkidi, empowering students for leadership roles both within and beyond the legal profession.
 
 
             </p>
           </Container>
-          <div  className="d-flex justify-content-center align-items-center">
+          <div className="d-grid">
             <Button
               variant="warning"
+              size="lg"
+              className="px-5"
               onClick={() =>
                 window.scrollTo({ top: 0, behavior: "smooth" })
               }
-             
             >
-              Apply Now
+             <strong><small>Apply Now</small></strong>
             </Button>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* ==========Placement Section========= */}
+      <section className="placement-parallax">
+
+        <div className="placement-overlay">
+
+          <div className="placement-content">
+            <h2 className="text-warning fw-bold text-center training-placement-heading">Training & Placement</h2><br />
+            <Container>
+              <p className="text-light fs-3">
+                Nehru Corporate Placement and Industrial Relations (NCPIR) acts as the high-octane bridge between academic potential and corporate powerhouse status, forging symbiotic partnerships that transform students into industry-ready assets through sharp, long-term placement strategies. Our vision is crystallized in the 2025–26 placement milestones:  the Nehru Academy of Law (NAL) achieved a high-impact benchmark with <span className="fw-bold text-warning">65% placement rate</span> , commanding a <span className="fw-bold text-warning">5.0 LPA average CTC</span> . By instilling career clarity and elite technical mastery, NCPIR continues to Create employable talent, Collaborate across rigorous scientific disciplines, and Compensate for the gap between theory and practice—ensuring every NGI graduate isn’t just seeking a career, but commanding one.
+              </p>
+            </Container>
           </div>
         </div>
       </section>
+
 
 
       {/* =====Campus Life=========== */}
@@ -335,11 +361,11 @@ function App() {
             {/* Left: Institute Info */}
             <Col md={4} className="footer-brand text-md-start text-center">
               <h4 className="footer-title">
-                Nehru Academy Of <br />Law
-              </h4>
+                NEHRU ACADEMY OF LAW<br />
+              </h4><small className="text-light">(Approved by BCI & Affiliated to University of Calicut)</small>
               <p className="footer-address">
-                Jawahar Gardens, Lakkidi <br />
-                Palakkad, Kerala
+                Jawahar Gardens, Lakkidi, Mangalam (po), <br /> Ottapalam, Palakkad, <br /> Kerala. 679301<br />
+
               </p>
             </Col>
 
@@ -386,7 +412,7 @@ function App() {
           {/* Bottom bar */}
           <Row>
             <Col className="footer-bottom text-center">
-              © {new Date().getFullYear()} Nehru Academy Of Law. All Rights Reserved.
+              © {new Date().getFullYear()} NEHRU ACADEMY OF LAW. All Rights Reserved.
             </Col>
           </Row>
         </Container>

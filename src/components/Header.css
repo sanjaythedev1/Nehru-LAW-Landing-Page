@@ -36,8 +36,8 @@
 }
 
 .logo img {
-  height: 70px;
-  max-width: 100%;
+  height: 50px;
+  max-width: 90%;
   border-radius: 5px;
   flex-shrink: 0;
 }
@@ -78,7 +78,7 @@
   }
 
   .logo img {
-    height: 65px;
+    height: 55px;
   }
 
   .contact-item {

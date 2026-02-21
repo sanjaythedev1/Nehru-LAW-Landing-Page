@@ -59,7 +59,7 @@ function Header() {
               admissionenquiry@nehrucolleges.com
             </a>
           </div>
-          <div className="contact-item">
+          {/* <div className="contact-item">
             <i className="fa-brands fa-whatsapp text-success fs-5"></i>
             <a
               href="https://wa.me/918592884777"
@@ -69,7 +69,7 @@ function Header() {
             >
               Chat On WhatsApp
             </a>
-          </div>
+          </div> */}
         </div>
       </Container>
     </header>

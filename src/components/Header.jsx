@@ -44,7 +44,7 @@ function Header() {
           <div className="contact-item">
             <i className="fa fa-phone text-primary fs-5"></i>
             <a
-              href="tel:+919656000005"
+              
               className="fw-bold text-decoration-none "
             >
               +91 - 9656000005

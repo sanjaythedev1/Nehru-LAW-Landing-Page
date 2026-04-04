@@ -142,7 +142,7 @@ const LandingPage = () => {
                                             </small>
 
                                         </Card.Title>
-                                        <Card.Text className="mt-auto ">{duration}</Card.Text>
+                                        <Card.Text className="mt-auto text-center ">{duration}</Card.Text>
                                         {/* <small>{programData.specialization}</small>  */}
                                     </Card.Body>
                                 </Card>
@@ -287,12 +287,7 @@ const LandingPage = () => {
                 <Row className="g-4">
                     <Col xs={12} md={4}>
                         <Ratio aspectRatio="16x9">
-                            <iframe
-                                src="https://www.youtube.com/embed/IzB9kez_SgA"
-                                title="YouTube video 1"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                            />
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/9u_qNB316xo?si=kgd93krxUyvVhZi6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </Ratio>
                     </Col>
 
@@ -309,12 +304,7 @@ const LandingPage = () => {
 
                     <Col xs={12} md={4}>
                         <Ratio aspectRatio="16x9">
-                            <iframe
-                                src="https://www.youtube.com/embed/mAWweOZfk4k"
-                                title="YouTube video 3"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowFullScreen
-                            />
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/_gWkthsWvpg?si=_rr8rApu43Z23yNU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </Ratio>
                     </Col>
                 </Row>
@@ -338,7 +328,7 @@ const LandingPage = () => {
 
                 </a> */}
 
-                {/* <a href="https://jawaharlalcolleges.com/"
+            {/* <a href="https://jawaharlalcolleges.com/"
           target="_blank"
           className="cta-btn for-More">
           <i class="fas fa-compass"></i>

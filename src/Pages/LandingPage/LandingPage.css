@@ -6,10 +6,25 @@
     --light-gold: #daa64d;
 }
 
+p {
+    text-align: justify !important;
+    hyphens: auto;
+    /* allow word breaks with hyphens */
+    word-break: break-word;
+    /* allow breaking long words */
+    overflow-wrap: break-word;
+}
+
+
+
 body {
     font-family: "Segoe UI", sans-serif;
     scroll-behavior: smooth;
     margin: 0;
+}
+
+h2 {
+    font-size: 2.1rem !important;
 }
 
 /* HERO */
@@ -58,6 +73,8 @@ body {
     font-weight: bold;
     display: block;
     margin-bottom: 25px;
+    text-align: start;
+    font-size: 25px;
 }
 
 .hero-title {
@@ -66,12 +83,14 @@ body {
     font-weight: 700;
     margin: 0;
     line-height: 1.2;
+    text-align: start;
 }
 
 .hero-subtitle {
     color: var(--light-gold);
     font-size: 20px;
     margin: 10px 0;
+    text-align: start !important;
 }
 
 .hero-description {
@@ -87,10 +106,12 @@ body {
 
     .hero-title {
         font-size: 40px !important;
+        text-align: center;
     }
 
     .hero-subtitle {
         font-size: 18px !important;
+        text-align: center !important;
     }
 }
 
@@ -126,10 +147,12 @@ body {
 
     .hero-title {
         font-size: 24px !important;
+        text-align: center;
     }
 
     .hero-subtitle {
         font-size: 14px !important;
+        text-align: center !important;
     }
 
     .hero-description {
@@ -138,7 +161,8 @@ body {
 
     .admission-tag {
         margin-bottom: 15px;
-        font-size: 14px;
+        font-size: 20px !important;
+        text-align: center;
     }
 }
 
@@ -153,10 +177,12 @@ body {
 
     .hero-title {
         font-size: 20px !important;
+        text-align: center;
     }
 
     .hero-subtitle {
         font-size: 13px !important;
+        text-align: center !important;
     }
 
     .hero-description {
@@ -166,6 +192,7 @@ body {
     .admission-tag {
         margin-bottom: 12px;
         font-size: 12px;
+        text-align: center;
     }
 }
 
@@ -552,6 +579,7 @@ body {
     opacity: 0.85;
     line-height: 1.6;
     color: white;
+    text-align: start;
 }
 
 /* Right section */
@@ -610,7 +638,7 @@ body {
     }
 
     .footer-address {
-        text-align: center;
+        text-align: center !important;
     }
 }
 
